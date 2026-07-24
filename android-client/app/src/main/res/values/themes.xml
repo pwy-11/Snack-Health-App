@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Snack" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 全局主色调 -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryLight</item>
+        <!-- 页面默认背景 -->
+        <item name="android:windowBackground">@color/bg_page</item>
+        <!-- 状态栏匹配主题色，夜间自动适配深色 -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- 关闭系统强制深色，完全由我们的颜色资源控制 -->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.Snack" parent="Base.Theme.Snack" />
+</resources>

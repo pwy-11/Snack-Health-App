@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础底色（夜间深灰背景） -->
+    <color name="white">#1E1E1E</color>
+    <color name="bg_page">#121212</color>
+    <color name="bg_press">#2A2A2A</color>
+
+    <!-- 主题主色调（紫色保持，提亮适配深色） -->
+    <color name="colorPrimary">#8B7CF5</color>
+    <color name="colorPrimaryLight">#3A2F6B</color>
+
+    <!-- 文字层级（夜间反白） -->
+    <color name="text_main">#F0F0F0</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#808080</color>
+
+    <!-- 底部导航文字 -->
+    <color name="nav_text_normal">#808080</color>
+    <color name="nav_text_selected">#8B7CF5</color>
+
+    <!-- 分割线 -->
+    <color name="line_divider">#333333</color>
+
+    <!-- 详情页营养卡片背景色 -->
+    <color name="light_blue">#1A2A3A</color>
+    <color name="light_warn">#3A321A</color>
+</resources>

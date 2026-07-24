@@ -1,0 +1,18 @@
+# IDE配置
+.idea/
+.vscode/
+*.iml
+
+# Android
+android-client/build/
+android-client/.gradle/
+android-client/app/build/
+*.apk
+
+# SpringBoot
+springboot-server/target/
+springboot-server/*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db

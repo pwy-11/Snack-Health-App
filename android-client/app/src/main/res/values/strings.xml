@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- APP基础 -->
+    <string name="app_name">零食测评APP</string>
+    <string name="app_title">零食健康测评</string>
+
+    <!-- 首页模块 -->
+    <string name="search_hint">搜索零食名称...</string>
+    <string name="hot_recommend">热门零食推荐</string>
+
+    <!-- 底部导航Tab -->
+    <string name="tab_home">首页</string>
+    <string name="tab_collect">收藏</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_mine">我的</string>
+
+    <!-- 页面标题 -->
+    <string name="page_collect">我的收藏</string>
+    <string name="page_history">浏览历史</string>
+    <string name="page_mine">个人中心</string>
+
+    <!-- 空白无数据提示 -->
+    <string name="empty_tip">暂无浏览记录</string>
+    <string name="empty_collect">暂无收藏零食</string>
+
+    <!-- 列表卡片格式化文字 -->
+    <string name="score_text">健康评分：%d/5</string>
+    <string name="health_score">健康评分：%d/5</string>
+    <string name="browse_time">浏览时间：%1$s | 评分：%2$d/5</string>
+
+    <!-- 详情页 营养项名称 -->
+    <string name="nut_calorie">热量</string>
+    <string name="nut_fat">脂肪</string>
+    <string name="nut_carbs">碳水</string>
+    <string name="nut_sugar">糖</string>
+    <string name="nut_protein">蛋白质</string>
+    <string name="nut_sodium">钠</string>
+
+    <!-- 详情页 板块标题 -->
+    <string name="title_analysis">成分分析</string>
+    <string name="title_tip">食用建议</string>
+
+    <!-- 详情页 提示文案 -->
+    <string name="tip_main_ingredient">主要成分：小麦粉、白砂糖、食用盐</string>
+    <string name="tip_daily_limit">建议每日食用量：≤30g</string>
+
+    <!-- 个人中心菜单 -->
+    <string name="default_user_name">零食用户</string>
+    <string name="count_format">收藏：%1$d | 历史：%2$d</string>
+    <string name="menu_collect">我的收藏</string>
+    <string name="menu_history">浏览历史</string>
+    <string name="menu_clear_cache">清除零食缓存</string>
+    <string name="menu_clear_history">清空浏览历史</string>
+    <string name="menu_setting">帮助与设置</string>
+
+    <!-- 弹窗Toast提示 -->
+    <string name="data_error">数据异常</string>
+    <string name="no_snack_data">未查询到该零食信息</string>
+    <string name="network_fail">网络请求失败</string>
+    <string name="collect_success">收藏成功</string>
+    <string name="collect_cancel">已取消收藏</string>
+    <string name="cache_clear_ok">缓存清除完成</string>
+    <string name="history_clear_ok">浏览历史已清空</string>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    android:background="@color/white"
+    android:padding="10dp"
+    android:orientation="vertical">
+
+    <!-- 名称控件ID和原布局统一 tv_snack_name -->
+    <TextView
+        android:id="@+id/tv_snack_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/text_normal"
+        android:textColor="@color/text_main"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- 图片控件ID iv_snack_cover -->
+        <ImageView
+            android:id="@+id/iv_snack_cover"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery"/>
+
+        <!-- 描述控件 tv_snack_desc 用来放浏览时间+评分 -->
+        <TextView
+            android:id="@+id/tv_snack_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:textSize="@dimen/text_small"
+            android:textColor="@color/colorPrimary"/>
+    </LinearLayout>
+
+    <!-- 隐藏卡路里控件，高度0占位置，防止ViewHolder找不到控件空指针 -->
+    <TextView
+        android:id="@+id/tv_snack_calorie"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"/>
+</LinearLayout>

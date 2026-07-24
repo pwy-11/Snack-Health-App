@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础底色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg_page">#F5F7FA</color>
+    <color name="bg_press">#E8E8E8</color>
+
+    <!-- 主题主色调（紫色标题栏） -->
+    <color name="colorPrimary">#6A5ACD</color>
+    <color name="colorPrimaryLight">#C8BFFF</color>
+
+    <!-- 文字层级 -->
+    <color name="text_main">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <!-- 底部导航文字 -->
+    <color name="nav_text_normal">#999999</color>
+    <color name="nav_text_selected">#6A5ACD</color>
+
+    <!-- 分割线 -->
+    <color name="line_divider">#E0E0E0</color>
+
+    <!-- 详情页营养卡片背景色 -->
+    <color name="light_blue">#E3F2FD</color>
+    <color name="light_warn">#FFF8E1</color>
+</resources>

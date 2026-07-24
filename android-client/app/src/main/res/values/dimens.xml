@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 导航栏尺寸 -->
+    <dimen name="nav_safe_padding">4dp</dimen>
+    <dimen name="nav_height">60dp</dimen>
+    <dimen name="nav_icon_size">24dp</dimen>
+
+    <!-- 页面通用边距 -->
+    <dimen name="page_margin">16dp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+
+    <!-- 阴影高度 -->
+    <dimen name="elevation_small">2dp</dimen>
+    <dimen name="elevation_mid">4dp</dimen>
+
+    <!-- 文字字号分级 -->
+    <dimen name="text_nav">12sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_normal">16sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_large">20sp</dimen>
+    <dimen name="text_page_title">24sp</dimen>
+</resources>
