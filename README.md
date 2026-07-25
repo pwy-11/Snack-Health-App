@@ -38,4 +38,6 @@ spring.datasource.password=123456
 
 ## 补充
 开发调试使用Logcat查看堆栈日志排查异常；支持JUnit单元测试。
+项目持续维护中，后续计划完善异常处理逻辑。
+
 ```
